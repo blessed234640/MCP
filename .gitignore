@@ -1,0 +1,36 @@
+# --- Python ---
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# --- Секреты и локальная конфигурация ---
+.env
+.env.*
+!.env.example
+.mcp.json
+!.mcp.json.example
+
+# --- Playwright MCP ---
+.playwright-mcp/
+
+# --- Артефакты сессии автооткликов (снимки и скриншоты hh.ru) ---
+# Содержат персональные данные — не публикуются.
+*.png
+*.md
+!README.md
+
+# --- ОС ---
+.DS_Store
+._*
+__MACOSX/
+Thumbs.db
+desktop.ini
+
+# --- Редакторы ---
+.idea/
+.vscode/
+*.swp

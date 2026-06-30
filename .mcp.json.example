@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "hh-ru": {
+      "command": "python",
+      "args": ["server.py"],
+      "env": {
+        "HH_TOKEN": "",
+        "SUPERJOB_APP_KEY": ""
+      }
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest", "--browser", "chrome"]
+    }
+  }
+}
